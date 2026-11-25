@@ -1,0 +1,6 @@
+{
+  "name": "AI GPU FinOps Platform",
+  "description": "Liquid Glass FinOps platform and interactive unit-economics simulator for self-hosted and cloud AI GPU inference.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
